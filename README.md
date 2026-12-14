@@ -6,4 +6,3 @@ I write code, gamedev and tools.
 [![YouTube](https://img.shields.io/badge/youtube-red?logo=youtube)](https://www.youtube.com/@helioscout)
 [![Mastodon](https://img.shields.io/mastodon/follow/116257555833098755?domain=https%3A%2F%2Fmastodon.bsd.cafe)](https://mastodon.bsd.cafe/@helioscout)
 [![Bluesky](https://img.shields.io/bluesky/followers/helioscout.bsky.social)](https://bsky.app/profile/helioscout.bsky.social)
-[![Twitter](https://img.shields.io/twitter/follow/helioscout)](https://x.com/helioscout)
