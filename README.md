@@ -5,3 +5,13 @@ I write code, gamedev and tools.
 [![Mastodon](https://img.shields.io/mastodon/follow/116257555833098755?domain=https%3A%2F%2Fmastodon.bsd.cafe)](https://mastodon.bsd.cafe/@helioscout)
 [![Bluesky](https://img.shields.io/bluesky/followers/helioscout.bsky.social)](https://bsky.app/profile/helioscout.bsky.social)
 [![ko-fi](https://img.shields.io/badge/Quick%20Tip-72a4f2?logo=ko-fi)](https://ko-fi.com/helioscout)
+
+I love programming, do it since childhood.
+My beloved languages are c, c3, odin, and rust.
+I have never used ai for coding and never will.
+Everything I build here I do as a hobby in my spare time.
+I like gamedev, pure coding, no big engines.
+I am barista at Code Crafters Cafe, a cozy place to discuss programming over a cup of coffee. A cozy place in the jungle of the techno world for all programmers who like to create high-quality and effective code from scratch with their own hands. Hobbyists, professionals, beginners, and just curious about how things really work. Open-source, free, quality, and handmade software written with a love for engineering and deep knowledge is code crafting.
+
+[ irc (libera.chat): #codecrafters ]
+[ irc (oftc.net):    #codecrafters ]
