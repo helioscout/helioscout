@@ -11,8 +11,9 @@ My beloved languages are c, c3, odin, and rust.\
 I have never used ai for coding and never will.\
 Everything I build here I do as a hobby in my spare time.\
 I like gamedev, pure coding, no big engines.\
-I am barista at Code Crafters Cafe, a cozy place to discuss programming over a cup of coffee. A cozy place in the jungle of the techno world for all programmers who like to create high-quality and effective code from scratch with their own hands. Hobbyists, professionals, beginners, and just curious about how things really work. Open-source, free, quality, and handmade software written with a love for engineering and deep knowledge is code crafting.
+I am barista at Code Crafters Cafe, a cozy place to discuss programming over a cup of coffee:
 ```
 [ irc (libera.chat): #codecrafters ]
 [ irc (oftc.net):    #codecrafters ]
 ```
+A cozy place in the jungle of the techno world for all programmers who like to create high-quality and effective code from scratch with their own hands. Hobbyists, professionals, beginners, and just curious about how things really work. Open-source, free, quality, and handmade software written with a love for engineering and deep knowledge is code crafting.
