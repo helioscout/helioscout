@@ -16,4 +16,4 @@ I am barista at Code Crafters Cafe, a cozy place to discuss programming over a c
 [ irc (libera.chat): #codecrafters ]
 [ irc (oftc.net):    #codecrafters ]
 ```
-A cozy place in the jungle of the techno world for all programmers who like to create high-quality and effective code from scratch with their own hands. Hobbyists, professionals, beginners, and just curious about how things really work. Open-source, free, quality, and handmade software written with a love for engineering and deep knowledge is code crafting.
+A cozy place in the jungle of the techno world for all programmers who like to create high-quality and effective code from scratch with their own hands. For everyone who just curious about how things really work. Open-source, free, quality, and handmade software written with a love for engineering and deep knowledge is code crafting.
