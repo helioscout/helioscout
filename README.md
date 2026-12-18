@@ -3,7 +3,6 @@ I write code, gamedev and tools.
 [![Support](https://img.shields.io/liberapay/patrons/modev.svg?logo=liberapay)](https://liberapay.com/modev)
 [![Sourcehut](https://img.shields.io/badge/sourcehut-code-orange?logo=sourcehut)](https://sr.ht/~helioscout)
 [![Mastodon](https://img.shields.io/mastodon/follow/116257555833098755?domain=https%3A%2F%2Fmastodon.bsd.cafe)](https://mastodon.bsd.cafe/@helioscout)
-[![Bluesky](https://img.shields.io/bluesky/followers/helioscout.bsky.social)](https://bsky.app/profile/helioscout.bsky.social)
 [![ko-fi](https://img.shields.io/badge/Quick%20Tip-72a4f2?logo=ko-fi)](https://ko-fi.com/helioscout)
 
 I love programming, do it for over 30 years.\
@@ -19,4 +18,3 @@ I am barista at Code Crafters Cafe, a cozy place to discuss programming over a c
 A cozy place in the jungle of the techno world for all programmers who like to create high-quality and effective code from scratch with their own hands, for everyone who just curious about how things really work.
 
 [![Mastodon](https://img.shields.io/mastodon/follow/117768589045104591?domain=https%3A%2F%2Fmastodon.bsd.cafe%2F)](https://mastodon.bsd.cafe/@codecrafterscafe)
-[![Bluesky](https://img.shields.io/bluesky/followers/codecrafterscafe.bsky.social)](https://bsky.app/profile/codecrafterscafe.bsky.social)
