@@ -7,7 +7,7 @@ I write code, gamedev and tools.
 [![ko-fi](https://img.shields.io/badge/Quick%20Tip-72a4f2?logo=ko-fi)](https://ko-fi.com/helioscout)
 
 I love programming, do it for over 30 years.\
-My beloved languages are c, c3, odin, and rust.\
+My beloved languages are c and c3.\
 I have never used ai for coding and never will.\
 Everything I build here I do as a hobby in my spare time.\
 I like gamedev, pure coding, no big engines.\
