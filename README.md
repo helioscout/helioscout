@@ -12,8 +12,9 @@ Everything I build here I do as a hobby in my spare time.\
 I like gamedev, pure coding, no big engines.\
 I am barista at Code Crafters Cafe, a cozy place to discuss programming over a cup of coffee:
 ```
-[ irc (libera.chat): #codecrafters ]
-[ irc (oftc.net):    #codecrafters ]
+[ irc (libera.chat):   #codecrafters ]
+[ irc (oftc.net):      #codecrafters ]
+[ matrix: #codecrafterscafe:bsd.cafe ]
 ```
 A cozy place in the jungle of the techno world for all programmers who like to create high-quality and effective code from scratch with their own hands, for everyone who just curious about how things really work.
 
